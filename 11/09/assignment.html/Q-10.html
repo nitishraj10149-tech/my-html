@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Merged Cells Table</title>
+  <style>
+    table {
+      border-collapse: collapse;
+      width: 50%;
+      margin: 20px auto;
+    }
+    th, td {
+      border: 1px solid black;
+      padding: 10px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h2 style="text-align:center;">Table with Merged Cells</h2>
+
+  <table>
+    <tr>
+      <th>A</th>
+      <th>B</th>
+      <th>C</th>
+    </tr>
+    <tr>
+      <td>Row1</td>
+      <td colspan="2">spans 2 cols</td>
+    </tr>
+    <tr>
+      <td rowspan="2">spans 2 rows</td>
+      <td>Data</td>
+      <td>More</td>
+    </tr>
+    <tr>
+      <td colspan="2">yahh!</td>
+    </tr>
+  </table>
+</body>
+</html>

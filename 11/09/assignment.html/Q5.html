@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Feedback Form</title>
+</head>
+<body>
+  <h2>Feedback Form</h2>
+
+  <form action="submit_feedback.html" method="post">
+    
+    <label for="comments">Your Comments:</label><br>
+    <textarea id="comments" name="comments" rows="5" cols="40" placeholder="Write your feedback here..." required></textarea>
+    <br><br>
+
+
+    <label>Rate Us (1 to 5):</label><br>
+    <input type="radio" id="rate1" name="rating" value="1" required>
+    <label for="rate1">1</label>
+    <input type="radio" id="rate2" name="rating" value="2">
+    <label for="rate2">2</label>
+    <input type="radio" id="rate3" name="rating" value="3">
+    <label for="rate3">3</label>
+    <input type="radio" id="rate4" name="rating" value="4">
+    <label for="rate4">4</label>
+    <input type="radio" id="rate5" name="rating" value="5">
+    <label for="rate5">5</label>
+    <br><br>
+
+   
+    <input type="submit" value="Submit Feedback">
+  </form>
+</body>
+</html>
